@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crumb &amp; Co. Bakery &amp; Café</title>
+<meta name="description" content="Crumb &amp; Co. Bakery &amp; Café in Kano. Cookie boxes, mini tart boxes, cakes, pastries and more, baked from scratch and delivered. Order on WhatsApp with 24 hours' notice.">
+<link rel="icon" href="images/emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Inter:wght@400;500;600&amp;family=Pinyon+Script&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#fbf1de;font-family:Inter,system-ui,sans-serif}
+a{color:#7a1426}a:hover{color:#5c0e1b}
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:28px 20px}
+.mi{display:flex;flex-direction:column;gap:6px;min-width:0}
+.mn{margin:0;font-weight:600;line-height:1.3;color:#3b1a1f}
+.mp{margin:0;font-size:14px;font-weight:600;color:#7a1426}
+img{max-width:100%}
+a:focus-visible{outline:3px solid #b3202f;outline-offset:3px}
+</style>
+</head>
+<body>
+<!--
+  HOW TO ADD YOUR OWN PHOTOS
+  Every dashed beige box is a photo spot. To put a photo in one:
+    1. Save the photo in the "images" folder (e.g. images/brownies.jpg).
+    2. Replace the whole box, for example
+         <div style="width:100%;aspect-ratio:1/1; ...">Photo</div>
+       with
+         <img src="images/brownies.jpg" alt="Brownies" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;display:block">
+  Search this file for "Photo" to find the spots.
+-->
+<div style="display:flex;flex-direction:column;background:#fbf1de;color:#3b1a1f;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6">
+
+<!-- NAV -->
+<header style="background:#fbf1de;border-bottom:1px solid #d9b97f;padding:16px clamp(20px,5vw,64px);box-sizing:border-box">
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px">
+<a href="#top" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:#5c0e1b">
+<img src="images/emblem.png" alt="Crumb &amp; Co. emblem" style="width:56px;height:56px;border-radius:50%;object-fit:cover;display:block">
+<span style="display:flex;flex-direction:column;line-height:1.1">
+<span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:700">Crumb &amp; Co.</span>
+<span style="font-size:11px;letter-spacing:0.24em;text-transform:uppercase;font-weight:500">Bakery &amp; Café</span>
+</span>
+</a>
+<nav style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:15px;font-weight:500">
+<a href="#boxes" style="color:#5c0e1b;text-decoration:none">Gift boxes</a>
+<a href="#menu" style="color:#5c0e1b;text-decoration:none">Menu</a>
+<a href="#order" style="color:#5c0e1b;text-decoration:none">How to order</a>
+<a href="#story" style="color:#5c0e1b;text-decoration:none">Our story</a>
+<a href="https://wa.me/2347012931371" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#7a1426;color:#fbf1de;text-decoration:none;font-weight:600">Order on WhatsApp</a>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="top" style="padding:72px clamp(20px,5vw,64px);box-sizing:border-box">
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:48px 56px">
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<p style="margin:0;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#7a1426">Bakery &amp; Café · Kano · Opening soon</p>
+<h1 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(46px,6vw,78px);line-height:1.02;color:#5c0e1b;text-wrap:balance">A little sweetness goes a long way.</h1>
+<p style="margin:0;max-width:520px;font-size:19px">Cookie boxes and mini tart boxes, baked from scratch and tied with a red ribbon. Order any time with 24 hours' notice, delivered to you in Kano.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="https://wa.me/2347012931371" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;background:#7a1426;color:#fbf1de;text-decoration:none;font-weight:600">Order on WhatsApp</a>
+<a href="#menu" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;border:1.5px solid #7a1426;color:#7a1426;text-decoration:none;font-weight:600">See the menu</a>
+</div>
+<p style="margin:0;font-family:'Pinyon Script',cursive;font-size:36px;line-height:1.2;color:#9b1c2a">Bake · Treat · Enjoy</p>
+<p style="margin:0;font-size:14px;color:#5a343a">Made from scratch · Tied with a red ribbon · Delivery in Kano</p>
+</div>
+<div style="flex:1 1 380px;min-width:0">
+<div="" style="width:100%;aspect-ratio:4/5;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:999px 999px 18px 18px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;color:#7a1426;font-size:15px;font-weight:500">Hero photo: a cookie box on a wooden board</div>
+</div>
+</div>
+</section>
+
+<!-- GIFT BOXES -->
+<section id="boxes" style="background:#5c0e1b;color:#fbf1de;padding:88px clamp(20px,5vw,64px);box-sizing:border-box">
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:640px">
+<p style="margin:0;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#e2bd7e">Our two signature boxes</p>
+<h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(36px,4.5vw,56px);line-height:1.05;text-wrap:balance">Gift boxes, tied with a red ribbon</h2>
+<p style="margin:0;font-size:18px;color:#ecd9b8">Made in small batches, packed the same morning, and ready to give.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:32px">
+<div style="flex:1 1 440px;min-width:0;background:#fbf1de;color:#3b1a1f;border-radius:18px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px">
+<div style="position:relative;height:72px;margin:-20px -20px 0;display:flex;align-items:center;justify-content:center;border-radius:18px 18px 0 0;overflow:hidden"><div style="position:absolute;left:0;right:0;top:27px;height:16px;background:#b3202f"></div><svg viewBox="0 0 120 64" width="110" height="59" aria-hidden="true" style="position:relative;display:block"><path d="M60 30 C 44 4, 8 4, 8 28 C 8 54, 44 50, 60 30 Z" fill="#c8283a"></path><path d="M60 30 C 76 4, 112 4, 112 28 C 112 54, 76 50, 60 30 Z" fill="#c8283a"></path><path d="M56 34 L38 62 L52 58 L58 63 L62 38 Z" fill="#9b1c2a"></path><path d="M64 34 L82 62 L68 58 L62 63 L58 38 Z" fill="#9b1c2a"></path><rect x="51" y="22" width="18" height="16" rx="6" fill="#8f1522"></rect></svg></div>
+<div="" style="width:100%;aspect-ratio:4/3;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;color:#7a1426;font-size:15px;font-weight:500">Cookie box photo</div>
+<div style="display:flex;flex-direction:column;gap:12px;padding:0 8px 8px">
+<h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:36px;line-height:1.1;color:#5c0e1b">The Cookie Box</h3>
+<p style="margin:0">Six fresh cookies in three flavours, packed in a cream box with a red ribbon.</p>
+<p style="margin:0;font-size:15px;color:#5a343a">Chocolate Chip · Red Velvet · Lemon · Gingerbread · Chocolate</p>
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:700;color:#7a1426">₦5,000 <span style="font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:500;color:#5a343a">per box of 6</span></p>
+<div>
+<a href="https://wa.me/2347012931371" style="display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:999px;background:#7a1426;color:#fbf1de;text-decoration:none;font-weight:600">Order this box</a>
+</div>
+</div>
+</div>
+<div style="flex:1 1 440px;min-width:0;background:#fbf1de;color:#3b1a1f;border-radius:18px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px">
+<div style="position:relative;height:72px;margin:-20px -20px 0;display:flex;align-items:center;justify-content:center;border-radius:18px 18px 0 0;overflow:hidden"><div style="position:absolute;left:0;right:0;top:27px;height:16px;background:#b3202f"></div><svg viewBox="0 0 120 64" width="110" height="59" aria-hidden="true" style="position:relative;display:block"><path d="M60 30 C 44 4, 8 4, 8 28 C 8 54, 44 50, 60 30 Z" fill="#c8283a"></path><path d="M60 30 C 76 4, 112 4, 112 28 C 112 54, 76 50, 60 30 Z" fill="#c8283a"></path><path d="M56 34 L38 62 L52 58 L58 63 L62 38 Z" fill="#9b1c2a"></path><path d="M64 34 L82 62 L68 58 L62 63 L58 38 Z" fill="#9b1c2a"></path><rect x="51" y="22" width="18" height="16" rx="6" fill="#8f1522"></rect></svg></div>
+<div="" style="width:100%;aspect-ratio:4/3;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;color:#7a1426;font-size:15px;font-weight:500">Mini tart box photo</div>
+<div style="display:flex;flex-direction:column;gap:12px;padding:0 8px 8px">
+<h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:36px;line-height:1.1;color:#5c0e1b">The Mini Tart Box</h3>
+<p style="margin:0">Small, cupcake-size tarts in a rigid box so they arrive in one piece. Choose 4 or 6.</p>
+<p style="margin:0;font-size:15px;color:#5a343a">Strawberry · Apple · Lemon. Best eaten the same day.</p>
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:700;color:#7a1426">₦8,000 <span style="font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:500;color:#5a343a">for 4</span> · ₦12,000 <span style="font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:500;color:#5a343a">for 6</span></p>
+<div>
+<a href="https://wa.me/2347012931371" style="display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:999px;background:#7a1426;color:#fbf1de;text-decoration:none;font-weight:600">Order this box</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MENU -->
+<section id="menu" style="padding:96px clamp(20px,5vw,64px);box-sizing:border-box">
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:720px">
+<h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(64px,9vw,112px);line-height:1;color:#5c0e1b">The menu</h2>
+<p style="margin:0;font-size:18px">Everything is made from scratch, so please order at least 24 hours ahead. Not sure what to pick? Message us and we'll help.</p>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:48px">
+<h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:44px;color:#7a1426;border-bottom:1px solid #d9b97f;padding-bottom:8px">Sweet</h3>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Cookies &amp; Brownies · ₦5,000 per box</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Chocolate Chip Cookies</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Red Velvet Cookies</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Lemon Cookies</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Gingerbread Cookies</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Chocolate Cookies</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Brownies</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Pies, Tarts &amp; Meringues</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Mini Strawberry Pies</p><p class="mp">₦3,500</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Mini Lemon Tarts</p><p class="mp">₦3,500</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Apple Pie</p><p class="mp">₦4,000</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Mini Pavlova Nests</p><p class="mp">₦4,000</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Meringues</p><p class="mp">₦4,000</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Pastries · ₦4,500</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Danish Pastries</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Cinnamon Rolls</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Scones</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Puff Pastries</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Cakes &amp; Loaves · ₦4,000</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Lemon Drizzle Cake</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Lemon Crumble Cake</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Banana Bread</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Pumpkin Bread</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Carrot Cake</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Chocolate Cake</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Vanilla Butter Cake</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Date Cake</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Red Velvet Cake</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Confectionery · ₦4,000</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Turkish Delight</p></div>
+</div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:48px">
+<h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:44px;color:#7a1426;border-bottom:1px solid #d9b97f;padding-bottom:8px">Savoury</h3>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Pies</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Creamy Meat Pie</p><p class="mp">₦4,500</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Creamy Chicken Pie</p><p class="mp">₦4,500</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Savoury Pastries &amp; Snacks · ₦4,000 for 3</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Sausage Rolls</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Scotch Eggs</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Spring Rolls</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Samosas</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Chicken Rolls</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Mini Quiches</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Fish Rolls</p></div>
+</div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:48px">
+<h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:44px;color:#7a1426;border-bottom:1px solid #d9b97f;padding-bottom:8px">Drinks <span style="font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:#5a343a">Coming to the café</span></h3>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Iced Drinks · ₦3,500</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Iced Americano</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Iced Latte</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Iced Vanilla Latte</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Iced Caramel Latte</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Iced Mocha</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Cold Brew</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Iced Lemon Tea</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Iced Peach Tea</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Hot Drinks · ₦3,500</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Americano</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Latte</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Mocha</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Caramel Latte</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Vanilla Latte</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Cappuccino</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Flat White</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">English Breakfast Tea</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Green Tea</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Lemon Ginger Tea</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Mint Tea</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Chai Latte</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Hot Chocolate</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Fruit Refreshers &amp; Lemonades · ₦3,000</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Strawberry Refresher</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Mango Refresher</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Pineapple Refresher</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Hibiscus Refresher</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Lemonade Refresher</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Peach Lemonade</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Strawberry Lemonade</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Milkshakes · ₦3,500</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Vanilla Milkshake</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Chocolate Milkshake</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Strawberry Milkshake</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#7a1426">Frappés · Coming soon</p>
+<div class="mg">
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Caramel Frappé</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Mocha Frappé</p></div>
+<div class="mi"><div="" style="width:100%;aspect-ratio:1/1;background:#f0dcbc;border:1.5px dashed #b88a44;border-radius:10px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#7a1426;font-size:12px">Photo</div><p class="mn">Coffee Frappé</p></div>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- FROM OUR KITCHEN -->
+<section id="kitchen" style="background:#f0dcbc;padding:80px clamp(20px,5vw,64px);box-sizing:border-box">
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+<h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(36px,4.5vw,56px);line-height:1.05;color:#5c0e1b">From our kitchen</h2>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 240px;min-width:0"><img src="images/kitchen-mixing.jpg" alt="Mixing cookie dough in a glass bowl with butter, eggs and flour nearby" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block"><p style="margin:12px 0 0;font-size:15px;font-weight:500;color:#5c0e1b">Mixing the dough</p></div>
+<div style="flex:1 1 240px;min-width:0"><img src="images/kitchen-tarts.jpg" alt="Piping cream into tart shells with fresh berries beside them" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block"><p style="margin:12px 0 0;font-size:15px;font-weight:500;color:#5c0e1b">Filling the tarts</p></div>
+<div style="flex:1 1 240px;min-width:0"><img src="images/kitchen-packing.jpg" alt="Placing a berry tart into a Crumb &amp; Co. box" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block"><p style="margin:12px 0 0;font-size:15px;font-weight:500;color:#5c0e1b">Packing the boxes</p></div>
+<div style="flex:1 1 240px;min-width:0"><img src="images/kitchen-delivery.jpg" alt="Handing a Crumb &amp; Co. box to a customer at the door" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block"><p style="margin:12px 0 0;font-size:15px;font-weight:500;color:#5c0e1b">Delivery day</p></div>
+</div>
+</div>
+</section>
+
+<!-- HOW TO ORDER -->
+<section id="order" style="padding:88px clamp(20px,5vw,64px);box-sizing:border-box">
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(36px,4.5vw,56px);line-height:1.05;color:#5c0e1b">How to order</h2>
+<div style="display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:64px;line-height:1;font-weight:600;color:#9b1c2a">1</p>
+<h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:28px;color:#5c0e1b">Choose your box</h3>
+<p style="margin:0">Pick a cookie box or a mini tart box, and the day you'd like it. We need 24 hours' notice.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:64px;line-height:1;font-weight:600;color:#9b1c2a">2</p>
+<h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:28px;color:#5c0e1b">Message us on WhatsApp</h3>
+<p style="margin:0">Send your choice, your name and your delivery address in Kano. We'll confirm what's available and the price.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:64px;line-height:1;font-weight:600;color:#9b1c2a">3</p>
+<h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:28px;color:#5c0e1b">Pay and enjoy</h3>
+<p style="margin:0">Pay to confirm your slot. We bake to order, then deliver to your door.</p>
+</div>
+</div>
+<div style="background:#5c0e1b;color:#fbf1de;border-radius:18px;padding:32px clamp(20px,4vw,40px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px">
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:4px">
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:30px;line-height:1.2">Order any time, with 24 hours' notice</p>
+<p style="margin:0;color:#ecd9b8">Everything is made from scratch, so we need a day to bake. We deliver in Kano.</p>
+</div>
+<a href="https://wa.me/2347012931371" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;background:#fbf1de;color:#5c0e1b;text-decoration:none;font-weight:600">Order on WhatsApp</a>
+</div>
+</div>
+</section>
+
+<!-- STORY -->
+<section id="story" style="background:#f0dcbc;padding:88px clamp(20px,5vw,64px);box-sizing:border-box">
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:48px 64px">
+<div style="flex:1 1 360px;min-width:0">
+<div="" style="width:100%;aspect-ratio:1/1;background:#e6cfa8;border:1.5px dashed #b88a44;border-radius:18px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;color:#7a1426;font-size:15px;font-weight:500">Photo of the team baking</div>
+</div>
+<div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#7a1426">Our story</p>
+<h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(34px,4vw,50px);line-height:1.08;color:#5c0e1b;text-wrap:balance">Baked in a Kano kitchen, for a café we're saving toward.</h2>
+<p style="margin:0">Crumb &amp; Co. started at home. Every cookie box and tart box we sell goes toward our first bakery and café, where you'll be able to sit down with a warm drink and something fresh from the oven.</p>
+<p style="margin:0">Hi, I'm Rukayya Nasidi, the owner of Crumb &amp; Co. We bake everything from scratch, tie every box by hand, and we'd love for you to be part of the journey.</p>
+<p style="margin:0;font-family:'Pinyon Script',cursive;font-size:34px;line-height:1.2;color:#9b1c2a">Rukayya Nasidi</p>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#5c0e1b;color:#fbf1de;padding:64px clamp(20px,5vw,64px) 32px;box-sizing:border-box">
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;gap:40px 64px;justify-content:space-between">
+<div style="flex:1 1 320px;min-width:0;display:flex;align-items:center;gap:20px">
+<div style="width:96px;height:96px;flex:none;border-radius:50%;overflow:hidden;background:#fbf1de"><img src="images/emblem.png" alt="Crumb &amp; Co. emblem" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:32px;line-height:1.1">Crumb &amp; Co.</p>
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:22px;color:#ecd9b8">A little sweetness goes a long way.</p>
+</div>
+</div>
+<div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;font-size:12px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#e2bd7e">Find us</p>
+<p style="margin:0">WhatsApp: +2347012931371</p>
+<p style="margin:0">Kano, Nigeria</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:4px">
+<a href="https://www.instagram.com/" style="color:#fbf1de">Instagram</a>
+<a href="https://www.tiktok.com/" style="color:#fbf1de">TikTok</a>
+<a href="https://www.facebook.com/" style="color:#fbf1de">Facebook</a>
+<a href="https://x.com/" style="color:#fbf1de">X</a>
+</div>
+</div>
+</div>
+<p style="margin:0;padding-top:24px;border-top:1px solid #8a3a47;font-size:14px;color:#ecd9b8">© 2027 Crumb &amp; Co. Bakery &amp; Café</p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
